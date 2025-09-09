@@ -1,0 +1,41 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding:0;
+    align-items: center;
+    min-height: 100vh;
+    justify-content: center;
+    background-color: yellowgreen;
+}
+
+.wheather-container{
+    text-align: center;
+    border-radius: 10px;
+    width:100%;
+}
+h1{
+    font-weight: 200px;
+    margin: 10px 0px;
+}
+input{
+    padding: 10px;
+    font-size: 12px;
+    margin:10px
+}
+button{
+    padding:10px 20px;
+    background-color: cadetblue;
+    border-radius: 10px;
+}
+
+
+ul{
+  width: 100%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    background-color: azur;
+    flex-direction: column;
+    padding: 20px; 
+}
+
